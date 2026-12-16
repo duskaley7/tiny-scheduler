@@ -1,0 +1,8 @@
+# local ignores - duskaley7
+*.log
+.DS_Store
+coverage/
+.pytest_cache/
+*.swo
+Thumbs.db
+target/
